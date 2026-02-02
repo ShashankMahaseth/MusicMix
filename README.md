@@ -27,9 +27,9 @@ The UI is meticulously crafted to mirror industry-leading aesthetics, featuring 
 
 ## 📸 Screenshots
 
-| Home Discovery | Player Interface | In-App Browser |
-|:---:|:---:|:---:|
-| <img src="src/assets/image1.png" width="200" /> | <img src="src/assets/image2.png" width="200" /> | *(Add Browser Screenshot)* |
+| Home Discovery | Player Interface |
+|:---:|:---:|
+| <img src="src/assets/image1.png" width="200" /> | <img src="src/assets/image2.png" width="200" />
 
 ---
 
